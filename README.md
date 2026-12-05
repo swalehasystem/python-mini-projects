@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # Python Mini Projects
 
@@ -26,3 +27,7 @@ logical thinking and problem-solving skills.
 ## Purpose
 Learning Python through practical implementation
 of small projects.
+=======
+# python-mini-projects
+A collection of Python mini projects to strengthen programming fundamentals, logical thinking and problem-solving skills.
+>>>>>>> origin/main
