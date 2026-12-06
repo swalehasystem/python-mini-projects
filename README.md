@@ -10,7 +10,7 @@ logical thinking and problem-solving skills.
 | No. | Project | Status |
 |---|---|---|
 | 1 | Calculator | Completed |
-| 2 | Number Guessing Game | Upcoming |
+| 2 | Number Guessing Game | Completed |
 | 3 | Unit Converter | Upcoming |
 | 4 | Password Generator | Upcoming |
 | 5 | Word Counter | Upcoming |
@@ -29,4 +29,4 @@ of small projects.
 =======
 # python-mini-projects
 A collection of Python mini projects to strengthen programming fundamentals, logical thinking and problem-solving skills.
->>>>>>> origin/main
+
