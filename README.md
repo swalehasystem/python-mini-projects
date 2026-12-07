@@ -11,7 +11,7 @@ logical thinking and problem-solving skills.
 |---|---|---|
 | 1 | Calculator | Completed |
 | 2 | Number Guessing Game | Completed |
-| 3 | Unit Converter | Upcoming |
+| 3 | Unit Converter | Completed |
 | 4 | Password Generator | Upcoming |
 | 5 | Word Counter | Upcoming |
 | 6 | To-Do List | Upcoming |
