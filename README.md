@@ -14,7 +14,7 @@ logical thinking and problem-solving skills.
 | 3 | Unit Converter | Completed |
 | 4 | Password Generator | Completed |
 | 5 | Word Counter | Completed |
-| 6 | To-Do List | Upcoming |
+| 6 | To-Do List | Completed |
 | 7 | Simple Quiz | Upcoming |
 | 8 | Contact Book | Upcoming |
 
