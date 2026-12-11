@@ -15,7 +15,7 @@ logical thinking and problem-solving skills.
 | 4 | Password Generator | Completed |
 | 5 | Word Counter | Completed |
 | 6 | To-Do List | Completed |
-| 7 | Simple Quiz | Upcoming |
+| 7 | Expense Tracker | Completed |
 | 8 | Contact Book | Upcoming |
 
 ## Technologies
