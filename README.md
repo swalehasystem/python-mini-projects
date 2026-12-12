@@ -16,7 +16,7 @@ logical thinking and problem-solving skills.
 | 5 | Word Counter | Completed |
 | 6 | To-Do List | Completed |
 | 7 | Expense Tracker | Completed |
-| 8 | Contact Book | Upcoming |
+| 8 | Contact Book | Completed |
 
 ## Technologies
 - Python
